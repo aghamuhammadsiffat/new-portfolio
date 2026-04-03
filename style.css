@@ -2,5 +2,99 @@ header{
     background-color: black;
     color: antiquewhite;
     text-align: center;
-    padding: 30px;
+    padding: 20px;
+}
+
+nav a{
+color: white;
+text-decoration-line: none;
+font-size: 15px;
+padding: 10px;
+}
+
+.logo{
+height: 80px;
+width: 120px;
+}
+
+.Portfoilio {
+height: 210px;
+width: 200px;
+}
+
+
+nav a:hover{
+color: darkgoldenrod;
+}
+
+button{
+    height: 30px;
+    width: 120px;
+}
+    
+
+
+footer{
+background-color: black;
+color: antiquewhite;
+text-align: center;
+margin-top: 10px;
+padding: 15px;
+
+}
+/* .section3{
+ border: 1px solid black;
+background-color: bisque;
+text-align: center;
+font-style: italic; 
+border-radius: 15px;
+} */
+.section4{
+    border: 1px solid black;
+    background-color:bisque;
+    padding-bottom: 10px;
+    padding-left: 15px;
+border-radius: 15px;
+display: flex;
+flex-direction: column;
+grid-template-areas: 15px;
+    
+
+
+}
+.section{
+     background-color:bisque;
+     padding-top: 10PX;
+  
+    padding-left: 15px;
+    border-radius: 15px;
+  
+}
+.box1{
+border: 1px solid  black;
+border-radius: 5px;
+
+
+}
+.section5 div{
+ border: 1px solid black;
+background-color: bisque;
+padding: 20px;
+font-style: italic; 
+border-radius: 15px;
+}
+.section8 div{
+    background-color: bisque;
+    border: 1px solid black;
+    padding: 20px;
+    font-style: italic;
+    border-radius: 15px;
+}
+.section9 div{
+ background-color: bisque;
+    border: 1px solid black;
+    padding: 20px;
+    font-style: italic;
+    border-radius: 15px;
+
 }
